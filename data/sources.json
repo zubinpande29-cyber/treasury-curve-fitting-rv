@@ -1,0 +1,44 @@
+[
+  {
+    "file": "treasury_2020.csv",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2020/all?type=daily_treasury_yield_curve&field_tdr_date_value=2020&page&_format=csv",
+    "download_date": "2026-12-20T18:11:04.641127+00:00",
+    "sha256": "edcf1c8be9622f3cd92eb7de1847aefc3977e2118e2ff9af67f46614a5c306a7",
+    "kind": "real Treasury par yields"
+  },
+  {
+    "file": "treasury_2021.csv",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv",
+    "download_date": "2026-12-20T18:11:04.827397+00:00",
+    "sha256": "1be57e49c63a99f6002431a1030c8fbe539b71066c3eaf14f9f58ddc34492cea",
+    "kind": "real Treasury par yields"
+  },
+  {
+    "file": "treasury_2022.csv",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv",
+    "download_date": "2026-12-20T18:11:04.955984+00:00",
+    "sha256": "c33cb2758e5e34c2c23b7ab759d18681091860f3f9e5960112859f64f31cd814",
+    "kind": "real Treasury par yields"
+  },
+  {
+    "file": "treasury_2023.csv",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv",
+    "download_date": "2026-12-20T18:11:05.116901+00:00",
+    "sha256": "edb7f3904e11dcaa502cdcc03ad9b1b16c893802d166ce9bc5fa1118251249d4",
+    "kind": "real Treasury par yields"
+  },
+  {
+    "file": "treasury_2024.csv",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2024/all?type=daily_treasury_yield_curve&field_tdr_date_value=2024&page&_format=csv",
+    "download_date": "2026-12-20T18:11:05.350985+00:00",
+    "sha256": "6775840b76cd7fd41121f61d6f6c60184eca6b2ba49954ec7372c463cbeef34d",
+    "kind": "real Treasury par yields"
+  },
+  {
+    "file": "treasury_2025.csv",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_yield_curve&field_tdr_date_value=2025&page&_format=csv",
+    "download_date": "2026-12-20T18:11:05.502099+00:00",
+    "sha256": "cf2fa3da7f160384b63d2ead698532b1d76cd9f789ce4911e2304db85b14e6d5",
+    "kind": "real Treasury par yields"
+  }
+]

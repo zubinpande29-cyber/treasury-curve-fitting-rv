@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-20",
+  "data_kind": "real Treasury par yields; hypothetical trading P&L",
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "observations": 1500,
+  "tenors": 11,
+  "dropped_missing_rows": 0,
+  "nss_mean_daily_rmse_bp": 3.5436239250142827,
+  "spline_mean_daily_rmse_bp": 2.1112886487908895,
+  "nss_nonconverged_days": 0,
+  "nss_near_bound_days": 34,
+  "latest_pca_variance_ratios": [
+    0.8068471988093965,
+    0.10995417896542323,
+    0.02926629301433834
+  ],
+  "strategies": {
+    "butterfly": {
+      "days": 998,
+      "gross_pnl_usd": 9999.999999999776,
+      "cost_usd": 30200.0,
+      "net_pnl_usd": -20200.000000000226,
+      "net_sharpe": -0.6304023710922546,
+      "gross_sharpe": 0.31289772373611,
+      "max_drawdown_usd": -27350.000000000116,
+      "active_days": 475,
+      "net_pnl_double_cost_usd": -50400.00000000023
+    },
+    "slope": {
+      "days": 998,
+      "gross_pnl_usd": 39000.000000000044,
+      "cost_usd": 13600.0,
+      "net_pnl_usd": 25400.000000000047,
+      "net_sharpe": 0.2081514095555717,
+      "gross_sharpe": 0.31956757544654596,
+      "max_drawdown_usd": -47099.999999999985,
+      "active_days": 596,
+      "net_pnl_double_cost_usd": 11800.000000000044
+    }
+  }
+}
