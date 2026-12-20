@@ -72,7 +72,7 @@ def rolling_z(s, window=63):
 
 def positions(z, threshold, weights):
     target = np.where(z.abs() >= threshold, np.sign(z), 0.)
-    # Positive spread deviation implies long positive-weight yield legs.
+    # Positive spread deviation sets position = +1 x weights; positive weights gain when yields fall (see pnl()).
     # Observe close t, enter close t+1, first P&L at close t+2.
     return pd.DataFrame(np.asarray(target)[:, None] * weights, index=z.index, columns=list(TENORS)).shift(2).fillna(0.)
 
