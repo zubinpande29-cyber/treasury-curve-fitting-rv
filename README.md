@@ -17,7 +17,7 @@ From `outputs/summary.json` and `outputs/results.txt` (fixed $1,000 per bp gross
 | Slope net P&L, net Sharpe | +$25,400, 0.21 (gross Sharpe 0.32) |
 | Slope net P&L at doubled costs | +$11,800 |
 
-![Curve fit residuals, signals and strategy P&L](outputs/research.png)
+![Daily fit RMSE, hypothetical cumulative net P&L, and latest PCA loadings](outputs/research.png)
 
 ## How to run
 
