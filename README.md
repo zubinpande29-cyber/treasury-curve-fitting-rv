@@ -1,13 +1,46 @@
 # Treasury Curve Fitting and Relative Value Signal
 
-Real daily Treasury par yields with daily Nelson-Siegel-Svensson (NSS) and cubic spline fits, tenor residuals, hypothetical relative value trades and rolling PCA.
+Fits daily Nelson-Siegel-Svensson and cubic spline curves to Treasury par yields, tests two hypothetical mean-reversion relative value trades on the residuals, and runs rolling PCA.
 
-Run from this directory with Python and the installed numpy, pandas, scipy, scikit-learn and matplotlib packages:
+**Data:** REAL daily US Treasury par yields (official Treasury CSV, 2020-01-02 to 2025-12-31, 1,500 observations, 11 tenors). HYPOTHETICAL: all trading P&L, positions, costs and execution assumptions. No synthetic observations are used.
+
+## Results
+
+From `outputs/summary.json` and `outputs/results.txt` (fixed $1,000 per bp gross DV01, costs included):
+
+| Metric | Value |
+|---|---|
+| Mean daily fit RMSE, NSS / spline | 3.54 bp / 2.11 bp |
+| PCA variance explained, PC1 / PC2 / PC3 (latest) | 80.7% / 11.0% / 2.9% |
+| Butterfly net P&L, net Sharpe | -$20,200, -0.63 (gross Sharpe 0.31) |
+| Butterfly net P&L at doubled costs | -$50,400 |
+| Slope net P&L, net Sharpe | +$25,400, 0.21 (gross Sharpe 0.32) |
+| Slope net P&L at doubled costs | +$11,800 |
+
+![Curve fit residuals, signals and strategy P&L](outputs/research.png)
+
+## How to run
+
+Needs Python 3 with numpy, pandas, scipy, scikit-learn and matplotlib.
 
 ```sh
 python3 run_project.py
-python3 -m unittest discover -s tests -v
+python3 -m pytest -q                      # or: python3 -m unittest discover -s tests -v
 ```
+
+The raw yield cache is in `data/`. To refresh it (needs network): `python3 download_data.py`.
+
+## Limits
+
+- Weak or null result: the butterfly loses money net of costs, the slope trade is small with a Sharpe of 0.21, and there is no statistically established alpha.
+- Smoothing accuracy is not evidence of a profitable signal. The spline is non-interpolating, so in-sample RMSE is an imperfect model comparison against NSS.
+- NSS had 34 days with parameters near an optimizer bound (0 non-converged days).
+- All P&L is hypothetical, with a close-execution convention on indicative par yields (not traded closes) and a cost assumption of 0.1 bp of yield per dollar of changed DV01.
+- Omitted: security selection, carry, financing, convexity, market liquidity, and any notional or capital return claim.
+
+## Details
+
+Real daily Treasury par yields with daily Nelson-Siegel-Svensson (NSS) and cubic spline fits, tenor residuals, hypothetical relative value trades and rolling PCA.
 
 To refresh the raw cache, use `python3 download_data.py`. Existing files are preserved. `data/sources.json` records each source URL, actual UTC download timestamp and content hash. Download failures, if any, append to `data/download_failures.log`. The cached source is the official Treasury daily par yield CSV endpoint. No synthetic observations are used. All trading results and execution assumptions are hypothetical.
 
